@@ -1,0 +1,66 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    background: white;
+}
+#contenedor{
+    width: 500px;
+    height: 800px;
+    background-color: aqua;
+     margin:auto;
+    margin-top: 10px;
+}
+header{
+    width: 500px;
+    height: 100px;
+    background: tomato;
+}
+#Uno{
+    width: 500px;
+height: 100px;
+background: gray;
+text-align: center;
+line-height: 100px;
+}
+main{
+    width: 500px;
+height: 600px;
+background: gold;
+}
+#dos{
+    width: 500px;
+    height: 600px;
+    background-color:peachpuff;
+     text-align: justify;
+    font-size: 12px;
+   line-height: 20px;
+    
+}
+footer{
+    width: 500px;
+    height: 100px;
+    background-color: gray;
+}
+#tres{
+    width: 500px;
+    height: 100px;
+    background:gray;
+}
+ul{
+    display: flex;
+justify-content: center;
+    list-style: none;
+    padding: 0;
+    line-height: 100px;
+}
+      
+a{
+    font-size: 34px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
